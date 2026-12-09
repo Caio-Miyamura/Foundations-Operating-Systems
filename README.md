@@ -1,6 +1,6 @@
 # Operating Systems
 
-This repository follows my studies in operating systems, based on MC504 — Operating Systems, from the Institute of Computing at UNICAMP. The focus is on understanding how operating systems manage hardware resources, execute programs and coordinate computational tasks.
+This repository follows my studies in operating systems, based on `MC504` — Operating Systems, from the Institute of Computing at UNICAMP. The focus is on understanding how operating systems manage hardware resources, execute programs and coordinate computational tasks.
 
 ## Study Topics
 
